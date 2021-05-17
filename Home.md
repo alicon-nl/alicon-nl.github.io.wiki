@@ -1,3 +1,5 @@
-Welcome to the alicon wiki!
+# Alicon Wiki
 
-[Aliconnect](/aliconnect/api) [Wiki](/aliconnect/api/wiki) | [SourceForce](/aliconnect/sourceforce) [Wiki](/aliconnect/sourceforce/wiki) | [Alicon](/aliconnect/alicon) [Wiki](/aliconnect/alicon/wiki) | [Github](https://aliconnect.github.io/alicon) [Wiki](https://github.com/aliconnect/alicon?type=wiki)
+Welkom op Alicon Wiki
+
+[Home](/) | [Wiki](/aliconnect/alicon/wiki) | [Alicon](/aliconnect/alicon) | [Aliconnect](/aliconnect) | [API](/aliconnect/api) | [SourceForce](/aliconnect/sourceforce) | [Github](https://aliconnect.github.io/alicon) | [Wiki](https://github.com/aliconnect/alicon?type=wiki)
