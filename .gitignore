@@ -4,7 +4,7 @@
 .vs
 **node_modules**
 **data*.json
-*[a-zA-Z][0-9].*
+*[a-zA-Z][0-9].js
 
 
 /admin
