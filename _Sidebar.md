@@ -1,5 +1,3 @@
 Alicon
 
-- [Home](/)
-- [Wiki](/wiki)
-- [Aliconnect](//aliconnect.nl)
+- [Home](/) | [Wiki](/wiki) | [Aliconnect](//aliconnect.nl)
