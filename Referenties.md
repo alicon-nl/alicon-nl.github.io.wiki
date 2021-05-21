@@ -1,5 +1,6 @@
 
 
+- [Alicon](https://alicon.aliconnect.nl) | [Wiki](//alicon.aliconnect.nl/wiki) | [GitHub](https://github.com/alicon-nl/alicon-nl.github.io)
 - [Aliconnect](https://aliconnect.nl) | [Wiki](//aliconnect.nl/wiki) | [GitHub](https://github.com/aliconnect/aliconnect.github.io)
 - [API](//aliconnect.nl/api) | [Wiki](//aliconnect.nl/api/wiki) | [GitHub](https://github.com/aliconnect/api)
 - [SourceForce](https://sourceforce.aliconnect.nl) | [Wiki](//github.com/sourceforce-nl/sourceforce-nl.github.io/wiki?type=wiki) | [GitHub](https://github.com/sourceforce-nl/sourceforce-nl.github.io)
