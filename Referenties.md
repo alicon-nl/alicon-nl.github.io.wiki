@@ -18,7 +18,7 @@
     - [TMS](//rws-tms.github.io/tms) | [Wiki](//rws-tms.github.io/tms/wiki?type=wiki) | [GitHub](https://github.com/rws-tms/tms)
     - [EHT](//rws-tms.github.io/eht) | [GUI](https://rws-tms.github.io/eht/webroot) | [GitHub](https://github.com/rws-tms/eht)
 - [Tata](//tata-nl.github.io) | [Wiki](//github.com/tata-nl/tata-nl.github.io/wiki) | [GitHub](https://github.com/tata-nl/tata-nl.github.io)
-- [MOBA](//moba.aliconnect.nl) | [GitHub](https://github.com/moba-nl/moba-nl.github.io)
+- [MOBA](//moba-nl.github.io) | [GitHub](https://github.com/moba-nl/moba-nl.github.io)
 - [CRM Connect](//crmconnect.github.io) | [Wiki](//github.com/crmconnect/crmconnect.github.io/wiki?type=wiki) | [GitHub](https://github.com/crmconnect/crmconnect.github.io)
 - [Proving](//proving-nl.aliconnect.nl) | [Wiki](//proving-nl.aliconnect.nl/wiki) | [GitHub](https://github.com/proving-nl/proving-nl.github.io)
 - [Airo](//airo-nl.aliconnect.nl) | [Wiki](//airo-nl.aliconnect.nl/wiki) | [GitHub](https://github.com/airo-nl/airo-nl.github.io)
