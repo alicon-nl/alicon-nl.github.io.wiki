@@ -1,13 +1,9 @@
-<html>
-<head>
-	<title>application_and_implementation_stadium.htm</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>Applicatie en implementatie stadium</h1>
-
+# <html>
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Component and deployment diagram](Learn-UML-Component-and-deployment-diagram)  
+Voorgaand artikel [Learn UML Activity diagram](Learn-UML-Activity-diagram)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <ol>
 	<li>Voorwaarden voor start van applicatie stadium</li>
 	<li>Uitbreiding van bestaande diagrammen</li>
@@ -20,3 +16,5 @@
 </body>
 
 </html>
+
+

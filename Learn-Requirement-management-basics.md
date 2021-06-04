@@ -56,3 +56,11 @@
 - `Conflicts`: Requirements conflicting with this one
 - `Supporting materials`: Documentation like rules and regulations and so on
 - `History`: When is the requirement created and updated by whom
+
+<!-- DOCGEN START -->
+
+
+Volgend artikel [Learn UML Activity diagram](Learn-UML-Activity-diagram)  
+Voorgaand artikel [Learn ISA 95](Learn-ISA-95)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->

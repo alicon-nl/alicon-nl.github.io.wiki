@@ -1,4 +1,4 @@
-<h1>UML</h1>
+# <h1>UML</h1>
 
 <p><img border="0" src="img/index.10.jpg"></p>
 <p>&nbsp;</p>
@@ -43,3 +43,11 @@ OOSE toe te passen op de besturing, inrichting en ondersteuning van
 IT-organisaties.<br>
 &nbsp;</p>
 <p>&nbsp;</p>
+
+<!-- DOCGEN START -->
+
+
+Volgend artikel [Learn Why projects fail](Learn-Why-projects-fail)  
+Voorgaand artikel [Learn UML Werkwijze](Learn-UML-Werkwijze)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->

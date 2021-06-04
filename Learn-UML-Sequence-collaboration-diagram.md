@@ -1,39 +1,39 @@
-<html>
-<head>
-	<title>sequence_collaboration_diagram</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>Sequence and collaboration diagram</h1>
-<ol>
-	<li>Interactie</li>
-	<li>Instantie en levenslijn</li>
-	<li>Boodschap</li>
-	<li>Tijdconstraints</li>
-	<li>Asynchrone boodschap</li>
-	<li>Conditionele boodschap</li>
-	<li>Iteratie van boodschappen</li>
-	<li>Activering van een object</li>
-	<li>Actieve objecten</li>
-	<li>Recursie of zelfaanroep</li>
-	<li>Creatie en verwijdering</li>
-	<li>Resultaat van een operatie aanroep</li>
-	<li>Stereotype voor link oorsprong</li>
-</ol>
-<h2>Voorbeeld sequence diagram</h2>
+# UML-Sequence-collaboration-diagram
+<!-- DOCGEN START -->
+![UML-Sequence-collaboration-diagram](img/Learn-UML-Sequence-collaboration-diagram.jpg)
+Volgend artikel [Learn UML State diagram](Learn-UML-State-diagram)  
+Voorgaand artikel [Learn UML Samenhang](Learn-UML-Samenhang)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
+# Sequence and collaboration diagram
 
-<p><img border="0" src="sequen14.jpg"></p>
+- Interactie
+- Instantie en levenslijn
+- Boodschap
+- Tijdconstraints
+- Asynchrone boodschap
+- Conditionele boodschap
+- Iteratie van boodschappen
+- Activering van een object
+- Actieve objecten
+- Recursie of zelfaanroep
+- Creatie en verwijdering
+- Resultaat van een operatie aanroep
+- Stereotype voor link oorsprong
 
-<h2>Voorbeeld sequence diagram inloggen</h2>
-<p><img border="0" src="sequen30.jpg" width="474" height="325"></p>
-<p>&nbsp;</p>
-<h1>Notatie in het sequence diagram</h1>
-<p><img border="0" src="sequen37.jpg"></p>
-<h1>Notatie van het collaboratie diagram</h1>
-<p><img border="0" src="sequen38.jpg"></p>
+## Voorbeeld sequence diagram
 
-</body>
+![Voorbeeld sequence diagram](img/Voorbeeld-sequence-diagram.jpg)
 
-</html>
+## Voorbeeld sequence diagram inloggen
+
+![Voorbeeld sequence diagram inloggen](img/Voorbeeld-sequence-diagram-inloggen.jpg)
+
+
+# Notatie in het sequence diagram
+
+![Notatie in het sequence diagram](img/Notatie-sequence-diagram.jpg)
+
+# Notatie van het collaboratie diagram
+
+![Notatie in het collaboratie diagram](img/Notatie-collaboratie-diagram.jpg)

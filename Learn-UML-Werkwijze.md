@@ -1,13 +1,8 @@
-<html>
-<head>
-	<title>UML Klasse en object diagrammen</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>UML Werkwijze</h1>
-
+# <html>
+<!-- DOCGEN START -->
+Voorgaand artikel [Learn UML Verschil klasse object diagram](Learn-UML-Verschil-klasse-object-diagram)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <ol>
 	<li>Identificeer alle mogelijke kandidaat klasse</li>
 	<li>Selecteer de klasse uit de lijst van kandidaten</li>
@@ -25,3 +20,5 @@
 </body>
 
 </html>
+
+

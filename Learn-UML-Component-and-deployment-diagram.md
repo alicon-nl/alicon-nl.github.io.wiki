@@ -1,13 +1,9 @@
-<html>
-<head>
-	<title>component_and_deployment_diagram</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>Component- en deploymentdiagrammen</h1>
-
+# <html>
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Geavanceerde concepten](Learn-UML-Geavanceerde-concepten)  
+Voorgaand artikel [Learn UML Application and implementation stadium](Learn-UML-Application-and-implementation-stadium)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <ol>
 	<li>Concepten</li>
 	<li>Component</li>
@@ -22,3 +18,5 @@
 </body>
 
 </html>
+
+

@@ -1,43 +1,9 @@
-<html>
-<head>
-	<title>UML</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-	<script type="text/javascript" charset="UTF-8" src="https://aliconnect.nl/api/js?host&libraries=api&local=api"></script>
-	<script type="text/javascript" charset="UTF-8" src="/lib/js/aim.js"></script>
-	<script type="text/javascript" charset="UTF-8" src="/lib/js/web.js"></script>
-	<script type="text/javascript" charset="UTF-8" src="/docs/js/doc.js"></script>
-</head>
-<body class="page doc-content">
-<h1>Use cases</h1>
-<ol>
-	<li>Functionele en niet functionele eisen</li>
-	<li>Use-case in het ontwikkelingstraject</li>
-	<li>Gebruikersgeorienteerd werken (OOSE)</li>
-	<li>Concepten</li>
-	<li>Actor</li>
-	<li>Use-case</li>
-	<li>Use-case relaties</li>
-	<li>Het use case diagram</li>
-	<li>Werkwijze</li>
-</ol>
-<h2>Use-case template</h2>
-<p><img border="0" src="use_ca28.jpg"></p>
-<h2>Use-case diagram</h2>
-<p><img border="0" src="use_ca11.jpg"></p>
-<h1>Werkwijze</h1>
-<ol>
-	<li>Identificeer de grens van het systeem en vindt de actuatoren</li>
-	<li>Vind use-cases voor iedere actor</li>
-	<li>Bepaal (per use-case) de aannamen</li>
-	<li>Bepaal (per use-case) de interactie</li>
-	<li>Bepaal (per use-case) mogelijke uitzonderingen</li>
-	<li>Splits de veelvoorkomende sub cases uit</li>
-	<li>Make het use-case diagram</li>
-</ol>
-<h1>Use case voorbeeld</h1>
-
+# <html>
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Verschil klasse object diagram](Learn-UML-Verschil-klasse-object-diagram)  
+Voorgaand artikel [Learn UML Use case voorbeeld](Learn-UML-Use-case-voorbeeld)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <p><img border="0" src="use_ca12.jpg"></p>
 <table border="1" width="100%">
 	<tr>
@@ -91,3 +57,5 @@
 </body>
 
 </html>
+
+

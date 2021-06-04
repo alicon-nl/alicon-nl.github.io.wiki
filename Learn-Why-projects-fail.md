@@ -33,3 +33,10 @@ How the customer was billed
 How the system was supported  
 ![how](img/why_pr11.jpg)  
 What the customer really needed!
+
+<!-- DOCGEN START -->
+
+
+Voorgaand artikel [Learn UML](Learn-UML)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->

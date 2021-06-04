@@ -1,13 +1,9 @@
-<html>
-<head>
-	<title>UML Klasse en object diagrammen</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>UML Geavanceerde concepten</h1>
-
+# <html>
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Klasse en object diagrammen](Learn-UML-Klasse-en-object-diagrammen)  
+Voorgaand artikel [Learn UML Component and deployment diagram](Learn-UML-Component-and-deployment-diagram)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <h2>Onderwerpen</h2>
 <ol>
 	<li>Afgeleide attributen</li>
@@ -33,3 +29,5 @@
 </body>
 
 </html>
+
+

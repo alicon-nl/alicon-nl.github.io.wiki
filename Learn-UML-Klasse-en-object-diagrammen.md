@@ -1,13 +1,9 @@
-<html>
-<head>
-	<title>UML Klasse en object diagrammen</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>UML Klasse en object diagrammen</h1>
-
+# Learn-UML-Klasse-en-object-diagrammen
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Klassediagram met geavanceerde concepten](Learn-UML-Klassediagram-met-geavanceerde-concepten)  
+Voorgaand artikel [Learn UML Geavanceerde concepten](Learn-UML-Geavanceerde-concepten)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <ol>
 	<li>Object of instantie</li>
 	<li>Klasse</li>

@@ -1,12 +1,8 @@
-<html>
-<head>
-	<title>UML Activity diagram</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>UML Activity diagram</h1>
+# UML Activity Diagram
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Application and implementation stadium](Learn-UML-Application-and-implementation-stadium)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 
 <p>Concepten</p>
 <ol>
@@ -16,6 +12,7 @@
 	<li>Splitsing en synchronisatie</li>
 	<li>Swimlane</li>
 </ol>
+
 <p>Toepassingen</p>
 <ol>
 	<li>Voor workflow</li>

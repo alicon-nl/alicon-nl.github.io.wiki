@@ -1,5 +1,9 @@
 # UML OCL Object Constraint Language
-
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML OO](Learn-UML-OO)  
+Voorgaand artikel [Learn UML Object constraint language](Learn-UML-Object-constraint-language)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 More info https://aliconnect.nl/shared/standards/ocl.pdf
 
 ## Main Goals of the Lecture
@@ -216,8 +220,6 @@ results in true if an update message with arguments 2 and 4 was sent to the obse
 
 
 Navigation Expressions - Examples
-
-
 
 User defined type
 
@@ -622,8 +624,6 @@ M1 (Model)	•Model Verification ( CASE-Tool)
 M0	•Evaluation of Business Rules/Constraints
 (Objects)	•Testing
 
-
-
 	47
 
 
@@ -672,21 +672,15 @@ Some UML/OCL Tools
 
 Decennial Anniversary of Dresden OCL in 2009
 
-
-
 	50
 
 
 Dresden OCL2 for Eclipse
 
-
-
 	51
 
 
 Dresden OCL2 for Eclipse
-
-
 
 	52
 
@@ -762,3 +756,5 @@ for your attention!
 
 
 	60
+
+

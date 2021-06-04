@@ -57,3 +57,11 @@ ISA-95 werd tot ca. 2003 ook wel S95 genoemd.</p>
 <h1>Functional enterprise control model</h1>
 <p>
 <img border="0" src="../../../img/isa/isa-95-functional-enterprise-control-model.jpg" width="1181" height="659"></p>
+
+<!-- DOCGEN START -->
+
+
+Volgend artikel [Learn Requirement management basics](Learn-Requirement-management-basics)  
+Voorgaand artikel [Learn ISA 88](Learn-ISA-88)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->

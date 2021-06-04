@@ -1,4 +1,4 @@
-<h1>ANSI/ISA-88</h1>
+# <h1>ANSI/ISA-88</h1>
 
 <p>ANSI/ISA-88 of kortweg ISA-88 is een internationale standaard. Het helpt
 industrie�n om flexibel te kunnen produceren. De standaard bestaat uit modellen
@@ -198,3 +198,10 @@ other control modules.</p>
 ![a](img/index.68.jpg)
 ![a](img/index.69.jpg)
 ![a](img/index.70.jpg)
+
+<!-- DOCGEN START -->
+
+
+Volgend artikel [Learn ISA 95](Learn-ISA-95)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->

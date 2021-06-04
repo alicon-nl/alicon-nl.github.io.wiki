@@ -1,13 +1,9 @@
-<html>
-<head>
-	<title>component_and_deployment_diagram</title>
-	<meta http-equiv="Content-Language" content="nl">
-	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
-	<link rel="stylesheet" type="text/css" href="https://aliconnect.nl/lib/css/aim.css">
-</head>
-<body class="page doc-content">
-<h1>Verder met objectorientatie</h1>
-
+# Learn-UML-OO
+<!-- DOCGEN START -->
+Volgend artikel [Learn UML Samenhang](Learn-UML-Samenhang)  
+Voorgaand artikel [Learn UML OCL](Learn-UML-OCL)  
+Hoofd artikel [UML](UML)  
+<!-- DOCGEN END -->
 <ol>
 	<li>Objectgeorienteerde programmeertalen<ol>
 		<li>Objectgeorienteerd programeren of niet?</li>
@@ -20,7 +16,7 @@
 		<li>Gegevensbeheer</li>
 		<li>Objectgeorienteerde databases (ODBMS)</li>
 		<li>Relationele databases (RDBMS)</li>
-		<li>FilesTransformatie klassemodel – relationeel model</li>
+		<li>FilesTransformatie klassemodel ï¿½ relationeel model</li>
 		<li>Objectidentiteit</li>
 		<li>Associaties en aggregaties</li>
 		<li>Overerving</li>
