@@ -1,8 +1,12 @@
 # ISA-88
+
 <!-- DOCGEN START -->
-Volgend artikel [ISA-95](ISA-95)  
-Hoofd artikel [ISA](ISA)  
+<nav class='doctop'>
+<a class='up' href='ISA' title='ISA'></a>
+<a class='next' href='ISA-95' title='ISA-95'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [ISA-88 Physical structure](ISA-88-Physical-structure)

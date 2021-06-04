@@ -1,7 +1,11 @@
 # Standaardisatie
+
 <!-- DOCGEN START -->
-Hoofd artikel [Structure](Structure)  
+<nav class='doctop'>
+<a class='up' href='Structure' title='Structure'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [ISA International Standard for Automation](ISA)

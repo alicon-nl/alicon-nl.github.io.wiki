@@ -1,7 +1,11 @@
 # Ontwerp
+
 <!-- DOCGEN START -->
-Hoofd artikel [Werkwijze](Werkwijze)  
+<nav class='doctop'>
+<a class='up' href='Werkwijze' title='Werkwijze'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [UML](UML)

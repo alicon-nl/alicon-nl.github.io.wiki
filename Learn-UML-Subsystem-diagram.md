@@ -1,5 +1,9 @@
 # Learn-UML-Subsystem-diagram
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Learn-UML-State-diagram](Learn-UML-State-diagram)  
-Hoofd artikel [UML](UML)  
+<nav class='doctop'>
+<a class='up' href='UML' title='UML'></a>
+<a class='prev' href='Learn-UML-State-diagram' title='Learn-UML-State-diagram'></a>
+</nav>
 <!-- DOCGEN END -->
+

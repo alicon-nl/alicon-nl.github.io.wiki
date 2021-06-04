@@ -1,8 +1,12 @@
 # UML-Sequence-collaboration-diagram
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn-UML-State-diagram](Learn-UML-State-diagram)  
-Hoofd artikel [UML](UML)  
+<nav class='doctop'>
+<a class='up' href='UML' title='UML'></a>
+<a class='next' href='Learn-UML-State-diagram' title='Learn-UML-State-diagram'></a>
+</nav>
 <!-- DOCGEN END -->
+
 * Interactie
 * Instantie en levenslijn
 * Boodschap

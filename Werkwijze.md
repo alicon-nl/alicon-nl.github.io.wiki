@@ -1,9 +1,13 @@
 # Werkwijze
+
 <!-- DOCGEN START -->
-Volgend artikel [One Source One Truth](One-Source-One-Truth)  
-Voorgaand artikel [Process Development](Process-Development)  
-Hoofd artikel [Home](Home)  
+<nav class='doctop'>
+<a class='up' href='Home' title='Home'></a>
+<a class='prev' href='Process-Development' title='Process Development'></a>
+<a class='next' href='One-Source-One-Truth' title='One Source One Truth'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [Ontwerp](Ontwerp)

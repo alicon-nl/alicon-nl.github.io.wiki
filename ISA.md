@@ -1,7 +1,11 @@
 # ISA International Standard for Automation
+
 <!-- DOCGEN START -->
-Hoofd artikel [Standaardisatie](Standaardisatie)  
+<nav class='doctop'>
+<a class='up' href='Standaardisatie' title='Standaardisatie'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [ISA-88](ISA-88)

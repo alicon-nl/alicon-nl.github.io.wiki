@@ -1,7 +1,11 @@
 # UML
+
 <!-- DOCGEN START -->
-Hoofd artikel [Ontwerp](Ontwerp)  
+<nav class='doctop'>
+<a class='up' href='Ontwerp' title='Ontwerp'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [UML-Sequence-collaboration-diagram](UML-Sequence-collaboration-diagram)
