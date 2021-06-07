@@ -1,9 +1,7 @@
 # Learn
 
-<!-- DOCGEN START -->
+<!-- START -->
 <nav class='doctop'>
-<a class='up' href='Home' title='Home'></a>
-<a class='prev' href='One-Source-One-Truth' title='One Source One Truth'></a>
+<a href='One-Source-One-Truth' class='prev'><span>←</span> <small>One Source One Truth</small></a>
 </nav>
-<!-- DOCGEN END -->
-
+<!-- END -->

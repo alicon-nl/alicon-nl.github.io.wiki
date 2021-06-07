@@ -1,9 +1,7 @@
 # Skills
 
-<!-- DOCGEN START -->
+<!-- START -->
 <nav class='doctop'>
-<a class='up' href='Process-Development' title='Process Development'></a>
-<a class='prev' href='Systems' title='Systems'></a>
+<a href='Systems' class='prev'><span>←</span> <small>Systems</small></a>
 </nav>
-<!-- DOCGEN END -->
-
+<!-- END -->

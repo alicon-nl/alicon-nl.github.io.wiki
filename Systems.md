@@ -1,10 +1,9 @@
 # Systems
 
-<!-- DOCGEN START -->
+<!-- START -->
 <nav class='doctop'>
-<a class='up' href='Process-Development' title='Process Development'></a>
-<a class='prev' href='Structure' title='Structure'></a>
-<a class='next' href='Skills' title='Skills'></a>
+<a href='Structure' class='prev'><span>←</span> <small>Structure</small></a>
+<span> | </span>
+<a href='Skills' class='next'><small>Skills</small> <span>→</span></a>
 </nav>
-<!-- DOCGEN END -->
-
+<!-- END -->

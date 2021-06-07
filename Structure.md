@@ -1,16 +1,14 @@
 # Structure
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Process-Development' title='Process Development'></a>
-<a class='next' href='Systems' title='Systems'></a>
-</nav>
-<!-- DOCGEN END -->
-
-
-<!-- CHAPTER START -->
+<!-- START -->
 ## [Standaardisatie](Standaardisatie)
 
-Array [Lees verder...](Standaardisatie)
+ [Lees verder...](Standaardisatie)
 
-<!-- CHAPTER END -->
+<!-- END -->
+
+<!-- START -->
+<nav class='doctop'>
+<a href='Systems' class='next'><small>Systems</small> <span>→</span></a>
+</nav>
+<!-- END -->

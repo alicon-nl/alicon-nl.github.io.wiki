@@ -1,18 +1,15 @@
 # Process Development
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Home' title='Home'></a>
-<a class='next' href='Werkwijze' title='Werkwijze'></a>
-</nav>
+<!-- START -->
+
 ![Process Development](img/Process-Development.png)
-<!-- DOCGEN END -->
 
+<!-- END -->
 
-<!-- CHAPTER START -->
+<!-- START -->
 ## [Structure](Structure)
 
-Array [Lees verder...](Structure)
+ [Lees verder...](Structure)
 
 ## [Systems](Systems)
 
@@ -22,4 +19,10 @@ Array [Lees verder...](Structure)
 
  [Lees verder...](Skills)
 
-<!-- CHAPTER END -->
+<!-- END -->
+
+<!-- START -->
+<nav class='doctop'>
+<a href='Werkwijze' class='next'><small>Werkwijze</small> <span>→</span></a>
+</nav>
+<!-- END -->

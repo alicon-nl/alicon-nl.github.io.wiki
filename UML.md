@@ -1,13 +1,6 @@
 # UML
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Ontwerp' title='Ontwerp'></a>
-</nav>
-<!-- DOCGEN END -->
-
-
-<!-- CHAPTER START -->
+<!-- START -->
 ## [UML-Sequence-collaboration-diagram](UML-Sequence-collaboration-diagram)
 
 * Interactie
@@ -34,4 +27,4 @@
 
  [Lees verder...](Learn-UML-Subsystem-diagram)
 
-<!-- CHAPTER END -->
+<!-- END -->

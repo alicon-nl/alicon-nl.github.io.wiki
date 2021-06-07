@@ -1,15 +1,8 @@
 # Standaardisatie
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Structure' title='Structure'></a>
-</nav>
-<!-- DOCGEN END -->
-
-
-<!-- CHAPTER START -->
+<!-- START -->
 ## [ISA International Standard for Automation](ISA)
 
-Array [Lees verder...](ISA)
+ [Lees verder...](ISA)
 
-<!-- CHAPTER END -->
+<!-- END -->
