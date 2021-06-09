@@ -1,22 +1,15 @@
-# <html>
-<!-- DOCGEN START -->
-Volgend artikel [Learn UML Geavanceerde concepten](Learn-UML-Geavanceerde-concepten)  
-Voorgaand artikel [Learn UML Application and implementation stadium](Learn-UML-Application-and-implementation-stadium)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
-<ol>
-	<li>Concepten</li>
-	<li>Component</li>
-	<li>Node</li>
-	<li>Componentdiagram</li>
-	<li>Deploymentdiagram<br>
-&nbsp;</li>
-</ol>
-<h1>Overzicht van het component- en diploymentdiagram</h1>
-<p><img border="0" src="compon41.jpg"></p>
+# UML Component and deployment diagram
 
-</body>
+<!-- START --><nav class='doctop'><a href='Learn-UML-Application-and-implementation-stadium' class='prev'><span>←</span> <small>Application and implementation stadium</small></a><span> | </span><a href='Learn-UML-Geavanceerde-concepten' class='next'><small>Geavanceerde concepten</small> <span>→</span></a></nav><!-- END -->
 
-</html>
+1. Concepten
+1. Component
+1. Node
+1. Componentdiagram
+1. Deploymentdiagram  
 
+# Overzicht van het component- en diploymentdiagram
+![compon41.jpg](compon41.jpg)
+
+<!-- START --><nav class='doctop'><a href='Learn-UML-Application-and-implementation-stadium' class='prev'><span>←</span> <small>Application and implementation stadium</small></a><span> | </span><a href='Learn-UML-Geavanceerde-concepten' class='next'><small>Geavanceerde concepten</small> <span>→</span></a></nav><!-- END -->
 

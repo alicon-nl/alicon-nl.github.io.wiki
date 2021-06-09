@@ -1,5 +1,4 @@
 # Alicon
-
 <!-- START -->
 
 ![Alicon](img/Home.png)
@@ -11,20 +10,18 @@ Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwer
 Onze aanpak is strategie, structuur en systemen te verbinden. Wij zorgen voor de informatie-_architectuur_ om uw informatie-infra _structuur_ te ondersteunen.
 
 Wie heeft waarom, wat, waar en wanneer nodig en de beste benodigde informatie architectuur nodig om uw processen te ondersteunen.
+
 <!-- START -->
+
 ## [Process Development](Process-Development)
 
 [![Process Development](img/Process-Development.png)](Process-Development)
  [Lees verder...](Process-Development)
 
-## [Werkwijze](Werkwijze)
+## [Automation Integration Manager](AIM)
 
- [Lees verder...](Werkwijze)
-
-## [One Source, One Truth](One-Source-One-Truth)
-
-[![One Source, One Truth](img/One-Source-One-Truth.png)](One-Source-One-Truth)
-Alicon heeft hiervoor de _kennis_ en [_het gereedschap_](//aliconnect.nl/wiki), de verbindende schakel tussen systemen, een veilige interface naar iedere data bron van informatie, afgestemd op gebruiker. [Lees verder...](One-Source-One-Truth)
+[![Automation Integration Manager](img/AIM.png)](AIM)
+ [Lees verder...](AIM)
 
 ## [Learn](Learn)
 

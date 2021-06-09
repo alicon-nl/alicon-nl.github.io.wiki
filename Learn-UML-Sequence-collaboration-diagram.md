@@ -1,10 +1,13 @@
 # UML-Sequence-collaboration-diagram
-<!-- DOCGEN START -->
+
+<!-- START --><nav class='doctop'><a href='Learn-UML-OO' class='prev'><span>←</span> <small>OO</small></a><span> | </span><a href='Learn-UML-State-diagram' class='next'><small>State-diagram</small> <span>→</span></a></nav><!-- END -->
+
+<!-- START -->
+
 ![UML-Sequence-collaboration-diagram](img/Learn-UML-Sequence-collaboration-diagram.jpg)
-Volgend artikel [Learn UML State diagram](Learn-UML-State-diagram)  
-Voorgaand artikel [Learn UML Samenhang](Learn-UML-Samenhang)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
+
+<!-- END -->
+
 # Sequence and collaboration diagram
 
 - Interactie
@@ -29,7 +32,6 @@ Hoofd artikel [UML](UML)
 
 ![Voorbeeld sequence diagram inloggen](img/Voorbeeld-sequence-diagram-inloggen.jpg)
 
-
 # Notatie in het sequence diagram
 
 ![Notatie in het sequence diagram](img/Notatie-sequence-diagram.jpg)
@@ -37,3 +39,14 @@ Hoofd artikel [UML](UML)
 # Notatie van het collaboratie diagram
 
 ![Notatie in het collaboratie diagram](img/Notatie-collaboratie-diagram.jpg)
+
+<!-- START -->
+
+## [voorbeeld](Learn-UML-Sequence-collaboration-diagram-voorbeeld)
+
+ [Lees verder...](Learn-UML-Sequence-collaboration-diagram-voorbeeld)
+
+<!-- END -->
+
+<!-- START --><nav class='doctop'><a href='Learn-UML-OO' class='prev'><span>←</span> <small>OO</small></a><span> | </span><a href='Learn-UML-State-diagram' class='next'><small>State-diagram</small> <span>→</span></a></nav><!-- END -->
+

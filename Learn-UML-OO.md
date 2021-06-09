@@ -1,33 +1,28 @@
 # Learn-UML-OO
-<!-- DOCGEN START -->
-Volgend artikel [Learn UML Samenhang](Learn-UML-Samenhang)  
-Voorgaand artikel [Learn UML OCL](Learn-UML-OCL)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
-<ol>
-	<li>Objectgeorienteerde programmeertalen<ol>
-		<li>Objectgeorienteerd programeren of niet?</li>
-		<li>Klasse en overerving</li>
-		<li>Garbage collection</li>
-		<li>Polymorfisme &amp; dynamische binding</li>
-	</ol>
-	</li>
-	<li>Objectgeorienteerde op relationele databases<ol>
-		<li>Gegevensbeheer</li>
-		<li>Objectgeorienteerde databases (ODBMS)</li>
-		<li>Relationele databases (RDBMS)</li>
-		<li>FilesTransformatie klassemodel � relationeel model</li>
-		<li>Objectidentiteit</li>
-		<li>Associaties en aggregaties</li>
-		<li>Overerving</li>
-		<li>Niet standaard attribuuttypen</li>
-		<li>Instantiatie van objecten uit de database</li>
-	</ol>
-	</li>
-	<li>Patterns</li>
-	<li>Hergebruik</li>
-</ol>
 
-</body>
+<!-- START --><nav class='doctop'><a href='Learn-UML-OCL' class='prev'><span>←</span> <small>OCL</small></a><span> | </span><a href='Learn-UML-Sequence-collaboration-diagram' class='next'><small>Sequence-collaboration-diagram</small> <span>→</span></a></nav><!-- END -->
 
-</html>
+1. Objectgeorienteerde programmeertalen<ol>
+    <li>Objectgeorienteerd programeren of niet?
+  1. Klasse en overerving
+  1. Garbage collection
+  1. Polymorfisme &amp; dynamische binding
+  
+  
+  <li>Objectgeorienteerde op relationele databases
+  1. Gegevensbeheer
+  1. Objectgeorienteerde databases (ODBMS)
+  1. Relationele databases (RDBMS)
+  1. FilesTransformatie klassemodel � relationeel model
+  1. Objectidentiteit
+  1. Associaties en aggregaties
+  1. Overerving
+  1. Niet standaard attribuuttypen
+  1. Instantiatie van objecten uit de database
+  
+  
+  <li>Patterns
+  <li>Hergebruik
+
+<!-- START --><nav class='doctop'><a href='Learn-UML-OCL' class='prev'><span>←</span> <small>OCL</small></a><span> | </span><a href='Learn-UML-Sequence-collaboration-diagram' class='next'><small>Sequence-collaboration-diagram</small> <span>→</span></a></nav><!-- END -->
+

@@ -1,11 +1,4 @@
 # <html>
-<!-- DOCGEN START -->
-Volgend artikel [Learn UML Werkwijze](Learn-UML-Werkwijze)  
-Voorgaand artikel [Learn UML Use case](Learn-UML-Use-case)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
-</body>
 
-</html>
-
+<!-- START --><nav class='doctop'><a href='Learn-UML-Use-case' class='prev'><span>←</span> <small>Use-case</small></a></nav><!-- END -->
 

@@ -1,10 +1,4 @@
-# Learn-UML-Samenhang
-<!-- DOCGEN START -->
-![Learn-UML-Samenhang](img/Learn-UML-Samenhang.jpg)
-Volgend artikel [UML-Sequence-collaboration-diagram](UML-Sequence-collaboration-diagram)  
-Voorgaand artikel [Learn UML OO](Learn-UML-OO)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
-</body>
+# UML Samenhang
 
-</html>
+<!-- START --><nav class='doctop'><a href='Learn-UML-Intro' class='prev'><span>←</span> <small>Intro</small></a><span> | </span><a href='Learn-UML-Werkwijze' class='next'><small>Werkwijze</small> <span>→</span></a></nav><!-- END -->
+

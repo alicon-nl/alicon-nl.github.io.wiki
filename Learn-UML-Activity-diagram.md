@@ -1,38 +1,35 @@
 # UML Activity Diagram
-<!-- DOCGEN START -->
-Volgend artikel [Learn UML Application and implementation stadium](Learn-UML-Application-and-implementation-stadium)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
 
-<p>Concepten</p>
-<ol>
-	<li>Activiteit</li>
-	<li>Flow of control</li>
-	<li>Beslispunt en samenkomst</li>
-	<li>Splitsing en synchronisatie</li>
-	<li>Swimlane</li>
-</ol>
+<!-- START --><nav class='doctop'><a href='Learn-UML-Werkwijze' class='prev'><span>←</span> <small>Werkwijze</small></a><span> | </span><a href='Learn-UML-Application-and-implementation-stadium' class='next'><small>Application and implementation stadium</small> <span>→</span></a></nav><!-- END -->
 
-<p>Toepassingen</p>
-<ol>
-	<li>Voor workflow</li>
-	<li>Als algoritme</li>
-</ol>
-<h2>Een activiteitsdiagram met swimminglanes</h2>
-<p><img border="0" src="activi32.jpg"></p>
-<h2>Een activiteitsdiagram voor de operatie doeBestelling</h2>
-<p><img border="0" src="activi33.jpg"></p>
-<h1>Werkwijze</h1>
-<ol>
-	<li>Selecteer operaties en/of use-cases</li>
-	<li>Vindt de activiteiten en de bijbehorende flow of control</li>
-	<li>Bepaal per activiteit welk object verantwoordelijk is</li>
-	<li>Splits activiteiten indien nodig</li>
-</ol>
-<p>&nbsp;</p>
-<h1>Notatie van het activiteitsdiagram</h1>
-<p><img border="0" src="activi40.jpg"></p>
+Concepten
 
-</body>
+1. Activiteit
+1. Flow of control
+1. Beslispunt en samenkomst
+1. Splitsing en synchronisatie
+1. Swimlane
 
-</html>
+Toepassingen
+
+1. Voor workflow
+1. Als algoritme
+
+## Een activiteitsdiagram met swimminglanes
+![activi32.jpg](activi32.jpg)
+
+## Een activiteitsdiagram voor de operatie doeBestelling
+![activi33.jpg](activi33.jpg)
+
+# Werkwijze
+
+1. Selecteer operaties en/of use-cases
+1. Vindt de activiteiten en de bijbehorende flow of control
+1. Bepaal per activiteit welk object verantwoordelijk is
+1. Splits activiteiten indien nodig
+
+# Notatie van het activiteitsdiagram
+![activi40.jpg](activi40.jpg)
+
+<!-- START --><nav class='doctop'><a href='Learn-UML-Werkwijze' class='prev'><span>←</span> <small>Werkwijze</small></a><span> | </span><a href='Learn-UML-Application-and-implementation-stadium' class='next'><small>Application and implementation stadium</small> <span>→</span></a></nav><!-- END -->
+

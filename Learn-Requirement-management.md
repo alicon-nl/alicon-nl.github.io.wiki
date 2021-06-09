@@ -1,5 +1,9 @@
 # Requirement management
 
+<!-- START --><nav class='doctop'><a href='Learn-Why-projects-fail' class='prev'><span>←</span> <small>Why projects fail</small></a></nav><!-- END -->
+
+Requirement management
+
 # Itteratief requirement proces
 ![informal-statements-of-requirements](img/informal-statements-of-requirements.gif)
 
@@ -41,26 +45,24 @@
     26. Waiting Room
     27. Ideas for Solutions
 
-# Snow card
-![snow-card](img/snow-card.gif)
+<!-- START -->
 
-- `Requirement #`: Unique identifier
-- `Requirement type`: One of the types in the Volère template
-- `Event / use case #`: Events or use cases based upon this requirement
-- `Description`: Natural language intent of the requirement
-- `Rationale`: (Business) reason behind requirement’s existence
-- `Originator`: Stakeholder who raised the requirement
-- `Fit criterion`: Acceptance criterion (SMART) for the solution
-- `Customer satisfaction`: The degree of happiness if this requirement is implemented
-- `Customer dissatisfaction`: The degree of unhappiness if this requirement is not implemented
-- `Conflicts`: Requirements conflicting with this one
-- `Supporting materials`: Documentation like rules and regulations and so on
-- `History`: When is the requirement created and updated by whom
+## [Process](Learn-Requirement-management-Process)
 
-<!-- DOCGEN START -->
+[![Process](img/Learn-Requirement-management-Process.jpg)](Learn-Requirement-management-Process)
+ [Lees verder...](Learn-Requirement-management-Process)
 
+## [Informal statements](Learn-Requirement-management-Informal-statements)
 
-Volgend artikel [Learn UML Activity diagram](Learn-UML-Activity-diagram)  
-Voorgaand artikel [Learn ISA 95](Learn-ISA-95)  
-Hoofd artikel [Learn](Learn)  
-<!-- DOCGEN END -->
+[![Informal statements](img/Learn-Requirement-management-Informal-statements.gif)](Learn-Requirement-management-Informal-statements)
+ [Lees verder...](Learn-Requirement-management-Informal-statements)
+
+## [Snow card](Learn-Requirement-management-Snow-card)
+
+[![Snow card](img/Learn-Requirement-management-Snow-card.gif)](Learn-Requirement-management-Snow-card)
+ [Lees verder...](Learn-Requirement-management-Snow-card)
+
+<!-- END -->
+
+<!-- START --><nav class='doctop'><a href='Learn-Why-projects-fail' class='prev'><span>←</span> <small>Why projects fail</small></a></nav><!-- END -->
+

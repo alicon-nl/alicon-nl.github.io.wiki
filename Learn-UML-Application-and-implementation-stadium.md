@@ -1,20 +1,13 @@
-# <html>
-<!-- DOCGEN START -->
-Volgend artikel [Learn UML Component and deployment diagram](Learn-UML-Component-and-deployment-diagram)  
-Voorgaand artikel [Learn UML Activity diagram](Learn-UML-Activity-diagram)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
-<ol>
-	<li>Voorwaarden voor start van applicatie stadium</li>
-	<li>Uitbreiding van bestaande diagrammen</li>
-	<li>Koppeling van de diagrammen</li>
-	<li>Concepten</li>
-	<li>Klassenspecificatie</li>
-	<li>Werkwijze</li>
-</ol>
+# UML Application and implementation stadium
 
-</body>
+<!-- START --><nav class='doctop'><a href='Learn-UML-Activity-diagram' class='prev'><span>←</span> <small>Activity diagram</small></a><span> | </span><a href='Learn-UML-Component-and-deployment-diagram' class='next'><small>Component and deployment diagram</small> <span>→</span></a></nav><!-- END -->
 
-</html>
+1. Voorwaarden voor start van applicatie stadium
+1. Uitbreiding van bestaande diagrammen
+1. Koppeling van de diagrammen
+1. Concepten
+1. Klassenspecificatie
+1. Werkwijze
 
+<!-- START --><nav class='doctop'><a href='Learn-UML-Activity-diagram' class='prev'><span>←</span> <small>Activity diagram</small></a><span> | </span><a href='Learn-UML-Component-and-deployment-diagram' class='next'><small>Component and deployment diagram</small> <span>→</span></a></nav><!-- END -->
 

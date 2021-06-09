@@ -1,9 +1,7 @@
 # UML OCL Object Constraint Language
-<!-- DOCGEN START -->
-Volgend artikel [Learn UML OO](Learn-UML-OO)  
-Voorgaand artikel [Learn UML Object constraint language](Learn-UML-Object-constraint-language)  
-Hoofd artikel [UML](UML)  
-<!-- DOCGEN END -->
+
+<!-- START --><nav class='doctop'><a href='Learn-UML-Klassediagram-met-geavanceerde-concepten' class='prev'><span>←</span> <small>Klassediagram-met-geavanceerde-concepten</small></a><span> | </span><a href='Learn-UML-OO' class='next'><small>OO</small> <span>→</span></a></nav><!-- END -->
+
 More info https://aliconnect.nl/shared/standards/ocl.pdf
 
 ## Main Goals of the Lecture
@@ -14,8 +12,8 @@ More info https://aliconnect.nl/shared/standards/ocl.pdf
 - Inform what OCL tools can already be used
 
 ## Foundation: Assertions
--	An assertion is a predicate (i.e., a true–false statement) placed in a program to indicate that the developer thinks that the predicate is always true at that place [Wikipedia].
--	Usage in
+-  An assertion is a predicate (i.e., a true–false statement) placed in a program to indicate that the developer thinks that the predicate is always true at that place [Wikipedia].
+-  Usage in
   - Hoare logic [Hoare 1969]
   - Design by contract [Meyer 1986, Eiffel]
   - For run-time checking (Java (assert), JML, JASS, SQL, …)
@@ -83,7 +81,7 @@ context Meeting inv: end > start
 context Meeting inv startEndConstraint:
 self.end > self.start
 ```
--	Names can be given to the constraint
+-  Names can be given to the constraint
 
 ## Precondition /Postcondition
 - Constraint that specify the applicability and effect of an operation without stating an algorithm or implementation
@@ -216,8 +214,7 @@ results in true if an update message with arguments 2 and 4 was sent to the obse
   - User defined type (association end with multiplicity at most 1)
   - Collection (association end with multiplicity > 1)
 
-	26
-
+  26
 
 Navigation Expressions - Examples
 
@@ -229,9 +226,7 @@ context Meeting
 
 inv: self.moderator.gender = Gender::female
 
-
-	27
-
+  27
 
 Navigation Expressions - Examples
 
@@ -245,12 +240,9 @@ inv: self->collect(participants)->size()>=2 or with shorthand notation:
 
 context Meeting inv: self.participants->size()>=2
 
-
-	28
-
+  28
 
 Collection Operations (1)
-
 
 - 22 operations with variant meaning depending on the collection type such as
 
@@ -267,12 +259,9 @@ Set{Bag{1,2,2},Bag{2}}  Set{1,2}
 
 - Operations on ordered collections only (OrderedSet, Sequence) (such as first(), last(), indexOf())
 
-
-	29
-
+  29
 
 Collection Operations (2)
-
 
 Loop operations (Iterators) on all collection types any(expr)
 collect(expr)
@@ -291,16 +280,13 @@ reject(expr)
 
 sortedBy(expr)
 
-
-	30
-
+  30
 
 Loop Operation iterate()
 
-
 Collection->iterate( element : Type1;
 
-result	: Type2 = <expression>
+result  : Type2 = <expression>
 
 | <expression with element and result> }
 
@@ -312,12 +298,9 @@ Set{1,2,3}->
 
 iterate{i: Integer, sum: Integer=0 | sum + i }
 
-
-	31
-
+  31
 
 Further Examples for Collection Operations (1)
-
 
 - A teammeeting has to be organized for a whole team ( forAll()):
 
@@ -329,12 +312,9 @@ context Meeting inv: oclIsTypeOf(Teammeeting)
 
 implies participants->forAll(team=self.for)
 
-
-	32
-
+  32
 
 Further Examples for collection operations (2)
-
 
 •  Postconditions (select()):
 
@@ -346,12 +326,9 @@ post:
 
 result=meetings->select(isConfirmed)->size()
 
-
-	33
-
+  33
 
 Flattening of Collections
-
 
 Automatic flattening rule for all nested collections
 
@@ -367,12 +344,9 @@ What happens?
 
 - Results in a Bag(Person)
 
-
-	34
-
+  34
 
 Derivation Rule (derive, OCL2)
-
 
 - Derived attribute (size)
 
@@ -388,12 +362,9 @@ context Meeting::conflict:Set(Meeting)
 
 derive: select(m|m<>self and self.inConflict(m))
 
-
-	35
-
+  35
 
 Initial Value (init, OCL2)
-
 
 Examples
 
@@ -407,12 +378,9 @@ init: Set{}
 
 - Note that an initial value must be valid only at the object creation time!
 
-
-	36
-
+  36
 
 Query Operation (body, OCL2)
-
 
 - Operations that do not change the state of the system
 
@@ -428,12 +396,9 @@ Teammember::getMeetingTitles(): Bag(String)
 
 body: meetings->collect(title)
 
-
-	37
-
+  37
 
 Let Expression (let)
-
 
 - Interesting for complex expressions
 
@@ -446,14 +411,11 @@ participants.meetings-> forAll(m|m<>self and
 
 m.isConfirmed implies not self.inConflict(m))
 
-in	isConfirmed implies noConflict
+in  isConfirmed implies noConflict
 
-
-	38
-
+  38
 
 Defining New Attributes and Operations(def, OCL2)
-
 
 - Adding attributes and query operations to the model
 
@@ -465,12 +427,9 @@ context Meeting
 
 def: noConflict : Boolean = participants.meetings->forAll(m|m<>self and m.isConfirmed implies not self.inConflict(m))
 
-
-	39
-
+  39
 
 Packaging OCL Expressions
-
 
 package MeetingExample
 
@@ -486,12 +445,9 @@ init: Set{}
 
 endpackage
 
-
-	40
-
+  40
 
 Limitations of OCL
-
 
 - No support for inconsistency detection for OCL
 
@@ -509,12 +465,9 @@ Limitations of OCL
 
 Integer.allInstances()
 
-
-	41
-
+  41
 
 Building complete models with OCL
-
 
 - Statechart diagram
 
@@ -526,9 +479,7 @@ Building complete models with OCL
 
 - Use case diagram
 
-
-	42
-
+  42
 
 OCL in Statecharts - Example (oclInState())
 
@@ -538,16 +489,13 @@ oclInState(s: OclState) : Boolean
 
 context Vector::removeElement(d:Data)
 
-pre:	oclInState(notEmpty)
+pre:  oclInState(notEmpty)
 
 post: size@pre = 1 implies oclInState(empty)
 
-
-	43
-
+  43
 
 Undefined Values in OCL
-
 
 - An OCL expression can evaluate to „undefined“ (OclVoid)
 - For example: Access to an attribute value or navigation where no value is existent in the respective object
@@ -564,28 +512,22 @@ Undefined Values in OCL
 
 - False implies undefined = True
 
-
-	44
-
+  44
 
 The OclVoid Type
-
 
 - Undefined value is the only instance
 
 - Operation for testing if the value of an expression is undefined
 
 oclIsUndefined(): Boolean
---	true if the object is undefined
+--  true if the object is undefined
 
---	otherwise false
+--  otherwise false
 
-
-	45
-
+  45
 
 Some Tips for Writing OCL Expressions
-
 
 Constraints should be easy to read and write:
 
@@ -600,35 +542,31 @@ Constraints should be easy to read and write:
 
 - Use association end names (role names) instead of association names in modeling
 
-
-	46
-
+  46
 
 Typical Use Cases for OCL
 
 Metamodels: {MOF-, Ecore-based} X {UML, CWM, ODM, SBVR, PRR, DSLs}
 
-Model Layer	Examples
+Model Layer  Examples
 
-M2	•Specification of WFRs in OMG standards
-(Metamodel)	•Definition of Modeling Guidelines for DSLs
-	•Specification of Model Transformations
+M2  •Specification of WFRs in OMG standards
+(Metamodel)  •Definition of Modeling Guidelines for DSLs
+  •Specification of Model Transformations
 
-M1 (Model)	•Model Verification ( CASE-Tool)
-	•Evaluation of modeling guidelines
-	•Execution of model transformations
+M1 (Model)  •Model Verification ( CASE-Tool)
+  •Evaluation of modeling guidelines
+  •Execution of model transformations
 
-	•Specification of Business Rules/Constraints
-	•Specification of Test Cases
+  •Specification of Business Rules/Constraints
+  •Specification of Test Cases
 
-M0	•Evaluation of Business Rules/Constraints
-(Objects)	•Testing
+M0  •Evaluation of Business Rules/Constraints
+(Objects)  •Testing
 
-	47
-
+  47
 
 Examples for OCL on Metamodel
-
 
 - WFR in UML metamodel
 
@@ -636,7 +574,7 @@ context Classifier inv:
 
 not self.allParents->includes(self)
 
---	Generalization cycles are not allowed
+--  Generalization cycles are not allowed
 
 - UML modeling guideline for Java developers
 
@@ -646,12 +584,9 @@ self.generalization->size()<= 1
 
 -- Multiple inheritance is not allowed
 
-
-	48
-
+  48
 
 Some UML/OCL Tools
-
 
 - 12 OCL tools/libraries (see OCL Portal)
 
@@ -666,27 +601,21 @@ Some UML/OCL Tools
 - ArgoUML
 - Fujaba4Eclipse
 
-
-	49
-
+  49
 
 Decennial Anniversary of Dresden OCL in 2009
 
-	50
-
-
-Dresden OCL2 for Eclipse
-
-	51
-
+  50
 
 Dresden OCL2 for Eclipse
 
-	52
+  51
 
+Dresden OCL2 for Eclipse
+
+  52
 
 XMI Import into Dresden OCL2 for Eclipse
-
 
 - TopCased (EMF UML2 XMI)
 
@@ -696,65 +625,53 @@ XMI Import into Dresden OCL2 for Eclipse
 
 - Eclipse UML2 / UML2 Tools (EMF UML2 XMI)
 
-
-	53
-
+  53
 
 OCL Support in MagicDraw Enterprise Edition
-
 
 “OCL validation rules”
 
 (based on Dresden OCL2 Toolkit)
 
-1.	Specification on UML metamodel (M2) / Verification on UML models (M1)
+1.  Specification on UML metamodel (M2) / Verification on UML models (M1)
 
-2.	Specification of Stereotypes (M2) / Verification of UML models (M1)
+2.  Specification of Stereotypes (M2) / Verification of UML models (M1)
 
-3.	Specification on UML models (M1) / Verification of UML instances (objects)
+3.  Specification on UML models (M1) / Verification of UML instances (objects)
 
+  54
 
-	54
+  55
 
+  56
 
-	55
+  57
 
-
-	56
-
-
-	57
-
-
-	58
-
+  58
 
 Acronyms
 
+OCL  Object Constraint Language
 
-OCL	Object Constraint Language
+OMG  Object Management Group
 
-OMG	Object Management Group
+MOF  Meta-Object Facility
 
-MOF	Meta-Object Facility
+PRR  Production Rule Representation
 
-PRR	Production Rule Representation
+QVT  Query Views Transformation
 
-QVT	Query Views Transformation
+UML  Unified Modeling Language
 
-UML	Unified Modeling Language
+WFR  Well-Formedness Rule
 
-WFR	Well-Formedness Rule
-
-
-	59
-
+  59
 
 Thank you
 
 for your attention!
 
+  60
 
-	60
-
+<!-- START --><nav class='doctop'><a href='Learn-UML-Klassediagram-met-geavanceerde-concepten' class='prev'><span>←</span> <small>Klassediagram-met-geavanceerde-concepten</small></a><span> | </span><a href='Learn-UML-OO' class='next'><small>OO</small> <span>→</span></a></nav><!-- END -->
 
