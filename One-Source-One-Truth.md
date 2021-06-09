@@ -6,7 +6,7 @@
 
 <!-- END -->
 
-Alicon heeft hiervoor de _kennis_ en [_het gereedschap_](/sdk/wiki/Home), de verbindende schakel tussen systemen, een veilige interface naar iedere data bron van informatie, afgestemd op gebruiker.
+Alicon heeft hiervoor de _kennis_ en [_het gereedschap_](//aliconnect.nl/wiki), de verbindende schakel tussen systemen, een veilige interface naar iedere data bron van informatie, afgestemd op gebruiker.
 
 <!-- START -->
 <nav class='doctop'>

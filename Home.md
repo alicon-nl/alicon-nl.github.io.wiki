@@ -1,8 +1,8 @@
-# Welkom
+# Alicon
 
 <!-- START -->
 
-![Welkom](img/Home.png)
+![Alicon](img/Home.png)
 
 <!-- END -->
 
@@ -24,7 +24,7 @@ Wie heeft waarom, wat, waar en wanneer nodig en de beste benodigde informatie ar
 ## [One Source, One Truth](One-Source-One-Truth)
 
 [![One Source, One Truth](img/One-Source-One-Truth.png)](One-Source-One-Truth)
-Alicon heeft hiervoor de _kennis_ en [_het gereedschap_](https://aliconnect.nl), de verbindende schakel tussen systemen, een veilige interface naar iedere data bron van informatie, afgestemd op gebruiker. [Lees verder...](One-Source-One-Truth)
+Alicon heeft hiervoor de _kennis_ en [_het gereedschap_](//aliconnect.nl/wiki), de verbindende schakel tussen systemen, een veilige interface naar iedere data bron van informatie, afgestemd op gebruiker. [Lees verder...](One-Source-One-Truth)
 
 ## [Learn](Learn)
 
