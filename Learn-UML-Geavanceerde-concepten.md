@@ -1,7 +1,5 @@
 # UML Geavanceerde concepten
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-Component-and-deployment-diagram' class='prev'><span>←</span> <small>Component and deployment diagram</small></a><span> | </span><a href='Learn-UML-Klasse-object-diagrammen' class='next'><small>Klasse object diagrammen</small> <span>→</span></a></nav><!-- END -->
-
 ## Onderwerpen
 
 1. Afgeleide attributen
@@ -23,6 +21,3 @@
 
 ## Klasse diagram met geavanceerde objecten
 ![geavan26.jpg](geavan26.jpg)
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-Component-and-deployment-diagram' class='prev'><span>←</span> <small>Component and deployment diagram</small></a><span> | </span><a href='Learn-UML-Klasse-object-diagrammen' class='next'><small>Klasse object diagrammen</small> <span>→</span></a></nav><!-- END -->
-

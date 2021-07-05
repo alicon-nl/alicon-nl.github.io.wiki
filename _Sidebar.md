@@ -1,7 +1,12 @@
-- [Alicon](Home)
+- [Alicon](//alicon.aliconnect.nl/wiki/Home)
+  - Explore
+    - Legal
+      - [Gebruikersvoorwaarden](//aliconnect.nl/sdk/wiki/Explore-Legal-Terms-of-use)
+      - [Privacy beleid](//aliconnect.nl/sdk/wiki/Explore-Legal-Privacy-policy)
+      - [Cookie beleid](//aliconnect.nl/sdk/wiki/Explore-Legal-Cookie-policy)
   - [Process Development](Process-Development)
   - [Automation Integration Manager](AIM)
-  - [Learn](Learn)
+  - Learn
     - [ANSI/ISA-88](Learn-ISA-88)
       - [Physical structure](Learn-ISA-88-Physical-structure)
     - [ISA-95, de internationale standaard voor de integratie van kantoor- en productieautomatiseringssystemen.](Learn-ISA-95)

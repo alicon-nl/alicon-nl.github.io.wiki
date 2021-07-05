@@ -1,7 +1,5 @@
 # Requirement management
 
-<!-- START --><nav class='doctop'><a href='Learn-Why-projects-fail' class='prev'><span>←</span> <small>Why projects fail</small></a></nav><!-- END -->
-
 Requirement management
 
 # Itteratief requirement proces
@@ -44,25 +42,3 @@ Requirement management
     25. User Documentation
     26. Waiting Room
     27. Ideas for Solutions
-
-<!-- START -->
-
-## [Process](Learn-Requirement-management-Process)
-
-[![Process](img/Learn-Requirement-management-Process.jpg)](Learn-Requirement-management-Process)
- [Lees verder...](Learn-Requirement-management-Process)
-
-## [Informal statements](Learn-Requirement-management-Informal-statements)
-
-[![Informal statements](img/Learn-Requirement-management-Informal-statements.gif)](Learn-Requirement-management-Informal-statements)
- [Lees verder...](Learn-Requirement-management-Informal-statements)
-
-## [Snow card](Learn-Requirement-management-Snow-card)
-
-[![Snow card](img/Learn-Requirement-management-Snow-card.gif)](Learn-Requirement-management-Snow-card)
- [Lees verder...](Learn-Requirement-management-Snow-card)
-
-<!-- END -->
-
-<!-- START --><nav class='doctop'><a href='Learn-Why-projects-fail' class='prev'><span>←</span> <small>Why projects fail</small></a></nav><!-- END -->
-

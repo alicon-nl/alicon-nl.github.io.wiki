@@ -1,7 +1,5 @@
 # <html>
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-Toestands-diagram' class='prev'><span>←</span> <small>Toestands-diagram</small></a><span> | </span><a href='Learn-UML-Verschil-klasse-object-diagram' class='next'><small>Verschil-klasse-object-diagram</small> <span>→</span></a></nav><!-- END -->
-
 ![use_ca12.jpg](use_ca12.jpg)
 
 <table border="1" width="100%">
@@ -53,14 +51,3 @@
 
 # Notatie in het use-case diagram
 ![use_ca36.jpg](use_ca36.jpg)
-
-<!-- START -->
-
-## [<html>](Learn-UML-Use-case-voorbeeld)
-
- [Lees verder...](Learn-UML-Use-case-voorbeeld)
-
-<!-- END -->
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-Toestands-diagram' class='prev'><span>←</span> <small>Toestands-diagram</small></a><span> | </span><a href='Learn-UML-Verschil-klasse-object-diagram' class='next'><small>Verschil-klasse-object-diagram</small> <span>→</span></a></nav><!-- END -->
-

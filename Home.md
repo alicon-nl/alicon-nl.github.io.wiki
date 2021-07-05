@@ -1,30 +1,21 @@
 # Alicon
-<!-- START -->
 
-![Alicon](img/Home.png)
-
-<!-- END -->
-
-Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
+Onze missie is om organisaties _effectiever_ en _efficiënter_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
 
 Onze aanpak is strategie, structuur en systemen te verbinden. Wij zorgen voor de informatie-_architectuur_ om uw informatie-infra _structuur_ te ondersteunen.
 
 Wie heeft waarom, wat, waar en wanneer nodig en de beste benodigde informatie architectuur nodig om uw processen te ondersteunen.
 
-<!-- START -->
+Alicon heeft de _kennis_ en de verbindende schakel tussen systemen. Een veilige interface, afgestemd op de gebruiker, naar iedere data bron van informatie.
 
-## [Process Development](Process-Development)
+# Automation Integration Management
 
-[![Process Development](img/Process-Development.png)](Process-Development)
- [Lees verder...](Process-Development)
+Het [**Automation Integration Management**](//aliconnect.nl/sdk/wiki/Home) software platform biedt alle benodigde software om effectief en efficient een applicatie te bouwen.
 
-## [Automation Integration Manager](AIM)
+# Aliconnect
 
-[![Automation Integration Manager](img/AIM.png)](AIM)
- [Lees verder...](AIM)
+[**Aliconnect**](//aliconnect.nl/wiki/Home) biedt _account beheer_ met veilige _tweetraps verificatie_ en een _Data Management Server_ voor ontwikkelingen met het [Automation Integration Management](//aliconnect.nl/sdk/wiki/Home) software platform.
 
-## [Learn](Learn)
+# SourceForce
 
- [Lees verder...](Learn)
-
-<!-- END -->
+De [**SourceForce**](//sourceforce.aliconnect.nl/wiki/Home) groep is een partnerschap van bedrijven die gezamenlijk het software product [Automation Integration Management](//aliconnect.nl/sdk/wiki/Home) toepassen en ondersteunen.

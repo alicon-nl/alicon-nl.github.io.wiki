@@ -1,7 +1,5 @@
 # Learn-UML-OO
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-OCL' class='prev'><span>←</span> <small>OCL</small></a><span> | </span><a href='Learn-UML-Sequence-collaboration-diagram' class='next'><small>Sequence-collaboration-diagram</small> <span>→</span></a></nav><!-- END -->
-
 1. Objectgeorienteerde programmeertalen<ol>
     <li>Objectgeorienteerd programeren of niet?
   1. Klasse en overerving
@@ -23,6 +21,3 @@
   
   <li>Patterns
   <li>Hergebruik
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-OCL' class='prev'><span>←</span> <small>OCL</small></a><span> | </span><a href='Learn-UML-Sequence-collaboration-diagram' class='next'><small>Sequence-collaboration-diagram</small> <span>→</span></a></nav><!-- END -->
-

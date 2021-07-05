@@ -1,7 +1,5 @@
 # UML Introductie
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-Samenhang' class='next'><small>Samenhang</small> <span>→</span></a></nav><!-- END -->
-
 ![img/index.10.jpg](img/index.10.jpg)
 
 1. Het ontstaan van UML
@@ -45,6 +43,3 @@ De Rational Software Development Suite bevat onder andere
 Hiermee beschikt men over de methode, de technieken en de tools om OOBE en
 OOSE toe te passen op de besturing, inrichting en ondersteuning van
 IT-organisaties.
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-Samenhang' class='next'><small>Samenhang</small> <span>→</span></a></nav><!-- END -->
-

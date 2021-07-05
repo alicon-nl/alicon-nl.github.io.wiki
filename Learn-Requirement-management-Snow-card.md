@@ -1,13 +1,5 @@
 # Snow card
 
-<!-- START --><nav class='doctop'><a href='Learn-Requirement-management-Informal-statements' class='prev'><span>←</span> <small>Informal statements</small></a></nav><!-- END -->
-
-<!-- START -->
-
-![Snow card](img/Learn-Requirement-management-Snow-card.gif)
-
-<!-- END -->
-
 - `Requirement #`: Unique identifier
 - `Requirement type`: One of the types in the Volère template
 - `Event / use case #`: Events or use cases based upon this requirement
@@ -20,6 +12,3 @@
 - `Conflicts`: Requirements conflicting with this one
 - `Supporting materials`: Documentation like rules and regulations and so on
 - `History`: When is the requirement created and updated by whom
-
-<!-- START --><nav class='doctop'><a href='Learn-Requirement-management-Informal-statements' class='prev'><span>←</span> <small>Informal statements</small></a></nav><!-- END -->
-

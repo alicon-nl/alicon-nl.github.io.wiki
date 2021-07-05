@@ -1,7 +1,5 @@
 # Learn-UML-Klasse-en-object-diagrammen
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-Geavanceerde-concepten' class='prev'><span>←</span> <small>Geavanceerde concepten</small></a><span> | </span><a href='Learn-UML-Klassediagram-met-geavanceerde-concepten' class='next'><small>Klassediagram-met-geavanceerde-concepten</small> <span>→</span></a></nav><!-- END -->
-
 1. Object of instantie
 1. Klasse
 1. Attribute
@@ -60,6 +58,3 @@
 ![klasse34.jpg](klasse34.jpg)
 
 ![klasse35.jpg](klasse35.jpg)
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-Geavanceerde-concepten' class='prev'><span>←</span> <small>Geavanceerde concepten</small></a><span> | </span><a href='Learn-UML-Klassediagram-met-geavanceerde-concepten' class='next'><small>Klassediagram-met-geavanceerde-concepten</small> <span>→</span></a></nav><!-- END -->
-

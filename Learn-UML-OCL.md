@@ -1,7 +1,5 @@
 # UML OCL Object Constraint Language
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-Klassediagram-met-geavanceerde-concepten' class='prev'><span>←</span> <small>Klassediagram-met-geavanceerde-concepten</small></a><span> | </span><a href='Learn-UML-OO' class='next'><small>OO</small> <span>→</span></a></nav><!-- END -->
-
 More info https://aliconnect.nl/shared/standards/ocl.pdf
 
 ## Main Goals of the Lecture
@@ -672,6 +670,3 @@ Thank you
 for your attention!
 
   60
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-Klassediagram-met-geavanceerde-concepten' class='prev'><span>←</span> <small>Klassediagram-met-geavanceerde-concepten</small></a><span> | </span><a href='Learn-UML-OO' class='next'><small>OO</small> <span>→</span></a></nav><!-- END -->
-

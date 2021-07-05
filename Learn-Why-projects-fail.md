@@ -1,7 +1,5 @@
 # Why projects fail
 
-<!-- START --><nav class='doctop'><a href='Learn-UML' class='prev'><span>←</span> <small>UML</small></a><span> | </span><a href='Learn-Requirement-management' class='next'><small>Requirement management</small> <span>→</span></a></nav><!-- END -->
-
 ## The Standish report
 
 1. Incomplete requirements **13.1%**
@@ -35,6 +33,3 @@ How the customer was billed
 How the system was supported  
 ![how](img/why_pr11.jpg)  
 What the customer really needed!
-
-<!-- START --><nav class='doctop'><a href='Learn-UML' class='prev'><span>←</span> <small>UML</small></a><span> | </span><a href='Learn-Requirement-management' class='next'><small>Requirement management</small> <span>→</span></a></nav><!-- END -->
-

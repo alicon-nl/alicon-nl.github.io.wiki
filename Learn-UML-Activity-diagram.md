@@ -1,7 +1,5 @@
 # UML Activity Diagram
 
-<!-- START --><nav class='doctop'><a href='Learn-UML-Werkwijze' class='prev'><span>←</span> <small>Werkwijze</small></a><span> | </span><a href='Learn-UML-Application-and-implementation-stadium' class='next'><small>Application and implementation stadium</small> <span>→</span></a></nav><!-- END -->
-
 Concepten
 
 1. Activiteit
@@ -30,6 +28,3 @@ Toepassingen
 
 # Notatie van het activiteitsdiagram
 ![activi40.jpg](activi40.jpg)
-
-<!-- START --><nav class='doctop'><a href='Learn-UML-Werkwijze' class='prev'><span>←</span> <small>Werkwijze</small></a><span> | </span><a href='Learn-UML-Application-and-implementation-stadium' class='next'><small>Application and implementation stadium</small> <span>→</span></a></nav><!-- END -->
-

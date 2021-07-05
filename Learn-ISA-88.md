@@ -1,7 +1,5 @@
 # ANSI/ISA-88
 
-<!-- START --><nav class='doctop'><a href='Learn-ISA-95' class='next'><small>ISA-95</small> <span>→</span></a></nav><!-- END -->
-
 ANSI/ISA-88 of kortweg ISA-88 is een internationale standaard. Het helpt
 industrie�n om flexibel te kunnen produceren. De standaard bestaat uit modellen
 en termen die het productieproces logisch indelen en de besturing van het
@@ -182,8 +180,7 @@ centered on a piece of processing equipment such as a filter. Functionally, the
 scope of the equipment module is defined by the finite tasks it is designed to
 carry out.
 
-<h2 style="text-align: left; direction: ltr; unicode-bidi: embed; vertical-align: baseline; margin-top: 12.0pt; margin-bottom: 0pt">
-Control module
+## Control module
 
 ![img/control-module.gif](img/control-module.gif)
 
@@ -196,8 +193,10 @@ other control modules.
 
 ## State transition diagram for a unit/machine at the unit level
 ![aa](img/state-diagram-unit.jpg)
+
 ## State transition diagram for procedural elements
 ![aa](img/state-diagram-procedural-elements.jpg)
+
 ## State transition diagram for the equipment phase
 ![aa](img/state-diagram-equipment-phase.jpg)
 
@@ -215,15 +214,3 @@ other control modules.
 ![a](img/index.68.jpg)
 ![a](img/index.69.jpg)
 ![a](img/index.70.jpg)
-
-<!-- START -->
-
-## [Physical structure](Learn-ISA-88-Physical-structure)
-
-[![Physical structure](img/Learn-ISA-88-Physical-structure.png)](Learn-ISA-88-Physical-structure)
- [Lees verder...](Learn-ISA-88-Physical-structure)
-
-<!-- END -->
-
-<!-- START --><nav class='doctop'><a href='Learn-ISA-95' class='next'><small>ISA-95</small> <span>→</span></a></nav><!-- END -->
-
