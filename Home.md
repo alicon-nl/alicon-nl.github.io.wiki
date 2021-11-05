@@ -1,5 +1,8 @@
 # Alicon
 
+dfasdfas
+
+
 Onze missie is om organisaties _effectiever_ en _efficiënter_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
 
 Onze aanpak is strategie, structuur en systemen te verbinden. Wij zorgen voor de informatie-_architectuur_ om uw informatie-infra _structuur_ te ondersteunen.
@@ -9,6 +12,8 @@ Wie heeft waarom, wat, waar en wanneer nodig en de beste benodigde informatie ar
 Alicon heeft de _kennis_ en de verbindende schakel tussen systemen. Een veilige interface, afgestemd op de gebruiker, naar iedere data bron van informatie.
 
 # Automation Integration Management
+
+- [Learn-ISA-88](Learn-ISA-88)
 
 Het [**Automation Integration Management**](//aliconnect.nl/sdk/wiki/Home) software platform biedt alle benodigde software om effectief en efficient een applicatie te bouwen.
 
