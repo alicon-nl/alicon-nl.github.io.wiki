@@ -16,6 +16,8 @@ Quality
 Inventory
 
 # Resource Management
+![Learn-ISA-95-Manufacturing-operations-activities](img/Learn-ISA-95-Manufacturing-operations-activities.png)
+
 ![ISA 95 Functional Enterprise Control Model](img/isa-95-operationele-activiteiten-1.jpg)
 ![ISA 95 Functional Enterprise Control Model](img/isa-95-operationele-activiteiten-2.jpg)
 
@@ -35,7 +37,7 @@ productieautomatiseringssystemen. Bovendien kan ISA-95 worden gebruikt voor het
 opstellen van User Requirements, voor (MES) leveranciersselecties en als basis
 voor het ontwikkelen van MES systemen en databases. De ANSI/ISA-95 (ISA-95) is
 zo'n standaard voor Enterprise-Control System Integration.  
-  
+
 ISA-95 werd tot ca. 2003 ook wel S95 genoemd.
 
 # Levels van automatisering
