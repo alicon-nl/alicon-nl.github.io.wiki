@@ -89,3 +89,225 @@ Toepassingen
 
 ## Notatie van het activiteitsdiagram
 ![activi40.jpg](activi40.jpg)
+
+# UML Application and implementation stadium
+
+1. Voorwaarden voor start van applicatie stadium
+1. Uitbreiding van bestaande diagrammen
+1. Koppeling van de diagrammen
+1. Concepten
+1. Klassenspecificatie
+1. Werkwijze
+
+# UML Component and deployment diagram
+
+1. Concepten
+1. Component
+1. Node
+1. Componentdiagram
+1. Deploymentdiagram  
+
+## Overzicht van het component- en diploymentdiagram
+![compon41.jpg](compon41.jpg)
+
+# UML Geavanceerde concepten
+
+## Onderwerpen
+
+1. Afgeleide attributen
+1. Zichtbaarheid attributen en operaties
+1. Klasse attributen en operaties
+1. Afgeleide associaties
+1. Richting van een associatie
+1. Associatie klasse
+1. Aggregatie en compositie
+1. Abstracte klasse en operaties
+1. Meervoudige en herhaalde overerving
+1. Stereotype
+1. Interface
+1. Enumeratie
+1. Package
+1. Dependency-relaties
+1. Geparametriseerde klasse of template
+1. Constraints
+
+## Klasse diagram met geavanceerde objecten
+![geavan26.jpg](geavan26.jpg)
+
+# Learn-UML-Klasse-en-object-diagrammen
+
+1. Object of instantie
+1. Klasse
+1. Attribute
+1. Operatie
+1. Associatie
+1. Rol
+1. Multipliciteit
+1. Generalisatie en overerving
+1. Commentaar
+
+## Verschil klasse en object diagrammen
+![klasse25.jpg](klasse25.jpg)
+
+## Geavanceerde concepten
+
+1. Afgeleide attributen
+1. Zichtbaarheid attributen en operaties
+1. Klasse attributen en operaties
+1. Afgeleide associaties
+1. Richting van een associatie
+1. Associatie klasse
+1. Aggregatie en compositie
+1. Abstracte klasse en operaties
+1. Meervoudige en herhaalde overerving
+1. Stereotype
+1. Interface
+1. Enumeratie
+1. Package
+1. Dependency-relaties
+1. Geparametriseerde klasse of template
+1. Constraints
+
+## Klasse diagram met geavanceerde objecten
+![geavan26.jpg](geavan26.jpg)
+
+## Werkwijze
+
+1. Identificeer alle mogelijke kandidaat klasse
+1. Selecteer de klasse uit de lijst van kandidaten
+1. Maak een model dictionary
+1. Identificeer associaties
+1. Identificeer attributen
+1. Identificeer operaties
+1. Generaliseer mbv overerving
+1. Maak OCL contraints
+1. Groepeer klasse eventueel in packages
+1. Itereer over de gedane stappen
+
+## CASE Klassediagram
+![klasse27.jpg](klasse27.jpg)
+
+## Vijfde voorbeeld klasse diagram
+![klasse42.jpg](klasse42.jpg)
+
+## Notatie in het klasse diagram
+![klasse34.jpg](klasse34.jpg)
+
+![klasse35.jpg](klasse35.jpg)
+
+## Learn-UML-Klassediagram-met-geavanceerde-concepten
+
+![Klasse9.jpg](Klasse9.jpg)
+
+# Learn-UML-OO
+
+1. Objectgeorienteerde programmeertalen<ol>
+    <li>Objectgeorienteerd programeren of niet?
+  1. Klasse en overerving
+  1. Garbage collection
+  1. Polymorfisme &amp; dynamische binding
+
+
+  <li>Objectgeorienteerde op relationele databases
+  1. Gegevensbeheer
+  1. Objectgeorienteerde databases (ODBMS)
+  1. Relationele databases (RDBMS)
+  1. FilesTransformatie klassemodel � relationeel model
+  1. Objectidentiteit
+  1. Associaties en aggregaties
+  1. Overerving
+  1. Niet standaard attribuuttypen
+  1. Instantiatie van objecten uit de database
+
+
+  <li>Patterns
+  <li>Hergebruik
+
+# Sequence-collaboration-diagram
+
+- Interactie
+- Instantie en levenslijn
+- Boodschap
+- Tijdconstraints
+- Asynchrone boodschap
+- Conditionele boodschap
+- Iteratie van boodschappen
+- Activering van een object
+- Actieve objecten
+- Recursie of zelfaanroep
+- Creatie en verwijdering
+- Resultaat van een operatie aanroep
+- Stereotype voor link oorsprong
+
+## Voorbeeld sequence diagram
+
+![Voorbeeld sequence diagram](img/Voorbeeld-sequence-diagram.jpg)
+
+## Voorbeeld sequence diagram inloggen
+
+![Voorbeeld sequence diagram inloggen](img/Voorbeeld-sequence-diagram-inloggen.jpg)
+
+## Notatie in het sequence diagram
+
+![Notatie in het sequence diagram](img/Notatie-sequence-diagram.jpg)
+
+## Notatie van het collaboratie diagram
+
+![Notatie in het collaboratie diagram](img/Notatie-collaboratie-diagram.jpg)
+
+
+# Learn-UML-State-diagram
+
+# Use Case
+
+![use_ca12.jpg](use_ca12.jpg)
+
+<table border="1" width="100%">
+  <tr>
+    <td width="170">Naam
+    <td>Boodschappenlijst versturen
+
+  <tr>
+    <td width="170">Aannamen
+    <td>Huisgenoot is ingelogt en zijn/haar weekschema wordt getoond.
+
+  <tr>
+    <td width="170">Beschrijving
+    <td>
+
+    1. Huisgenoot geeft aan een boodschappenlijst te willen versturen
+    1. Het systeem controleert of alle het schema voor de getoonde week
+      hebben ingevuld. Zo niet dan treed er een uitzondering op. Het
+      systeem genereert een boodschappenlijst voor de getoonde week en
+      toont deze.
+    1. Huisgenoot kan aan deze lijst items toevoegen en hoeveelheden
+      wijzigen. De huisgenoot kan nu kiezen:
+
+        <li>ofwel de lijst wordt verwijderd (dit is een uitzondering)
+
+      1. ofwel de lijst wordt bewaard,
+      1. ofwel de lijst wordt bewaard en verstuurd
+
+
+    1.
+
+
+
+  <tr>
+    <td width="170">Uitzonderingen
+    <td>[Schema niet ingevuld] Het systeem meld dat ��n van de schema's niet
+    is ingevuld. De use case wordt afgebroken.[Lijst niet bewaren] Het
+    systeem meldt dat de boodschappenlijst verwijderd wordt. De use case
+    wordt afgebroken.
+
+  <tr>
+    <td width="170">Resultaat
+    <td>Behalve als de use-case door het optreden van een uitzondering
+    afegbroken is, is er i het systeem een boodschappenlijst voor de
+    getoonde week.Deze kan al dan niet verstuurd zijn.
+
+
+<p>![use_ca29.jpg](use_ca29.jpg)
+
+## Notatie in het use-case diagram
+![use_ca36.jpg](use_ca36.jpg)
