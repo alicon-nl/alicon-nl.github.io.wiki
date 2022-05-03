@@ -21,3 +21,5 @@ Het [**Automation Integration Management**](//aliconnect.nl/sdk/wiki/Home) softw
 # SourceForce
 
 De [**SourceForce**](//sourceforce.aliconnect.nl/wiki/Home) groep is een partnerschap van bedrijven die gezamenlijk het software product [Automation Integration Management](//aliconnect.nl/sdk/wiki/Home) toepassen en ondersteunen.
+
+![ISA-95 Level of Automation](img/Learn-ISA-95-Levels-of-automation.png)
