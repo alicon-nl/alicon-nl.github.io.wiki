@@ -214,3 +214,7 @@ other control modules.
 ![a](img/index.68.jpg)
 ![a](img/index.69.jpg)
 ![a](img/index.70.jpg)
+
+# Physical structure
+
+![Learn-ISA-88-Physical-structure](img/Learn-ISA-88-Physical-structure.png)

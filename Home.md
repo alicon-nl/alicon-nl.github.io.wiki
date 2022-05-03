@@ -1,6 +1,6 @@
 # Alicon
 
-- [Learn-ISA-95](Learn/ISA88)
+- [Learn/ISA88](Learn/ISA88)
 - [[Learn/ISA88]]
 
 

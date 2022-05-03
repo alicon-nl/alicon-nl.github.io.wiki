@@ -1,1 +1,0 @@
-# Functional enterprise control model
