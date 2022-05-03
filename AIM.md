@@ -4,5 +4,6 @@ Alicon heeft hiervoor de _kennis_ en [_het gereedschap_](//aliconnect.nl/wiki/Ho
 
 
 1. [[Learn-ISA-88-Physical-structure]]
+1. [[Learn/ISA-88]]
 
 - ![test](assets/img/AIM.png)
