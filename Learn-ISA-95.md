@@ -8,6 +8,7 @@ ISA-95 werd tot ca. 2003 ook wel S95 genoemd.
 ![ISA 95 Functional Enterprise Control Model](img/isa-95-levels-of-automation.jpg)
 
 # Operationele activiteiten
+
 ![ISA 95 Functional Enterprise Control Model](img/isa-95-resource-management.jpg)
 
 Maintenance
@@ -22,10 +23,12 @@ Inventory
 ![ISA 95 Functional Enterprise Control Model](img/isa-95-operationele-activiteiten-2.jpg)
 
 # Functional enterprise control model
+
 ![ISA 95 Functional Enterprise Control Model](img/isa-95-functional-enterprise-control-model.jpg)
 
-<h1>ISA-95, de internationale standaard voor de integratie van kantoor- en
+ISA-95, de internationale standaard voor de integratie van kantoor- en
 productieautomatiseringssystemen.
+
 ISA-95 bestaat uit modellen en terminologie die nauwkeurig in kaart brengen
 welke informatie moet worden uitgewisseld tussen systemen gericht op verkoop,
 financi�n en logistiek en systemen gericht op productie, onderhoud en kwaliteit.
@@ -42,7 +45,7 @@ ISA-95 werd tot ca. 2003 ook wel S95 genoemd.
 
 # Levels van automatisering
 
-![../../../img/isa/isa-95-levels-of-automation.jpg](../../../img/isa/isa-95-levels-of-automation.jpg)
+![assets/img/isa-95-levels-of-automation.jpg](../../../img/isa/isa-95-levels-of-automation.jpg)
 
 # Operationele activiteiten
 
