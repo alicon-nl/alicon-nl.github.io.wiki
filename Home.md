@@ -1,7 +1,7 @@
-# Alicon
+# Alicon WIKI
 
-- [Learn/ISA88](Learn/ISA88)
-- [[Learn/ISA88]]
+- [Learn ISA88](Learn-ISA-88)
+- [[Learn-ISA-88]]
 
 
 Onze missie is om organisaties _effectiever_ en _efficiënter_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
